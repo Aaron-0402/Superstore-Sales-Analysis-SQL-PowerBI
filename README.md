@@ -243,19 +243,19 @@ Steps in the order I did them:
 8. **Dashboard:** five pages in Power BI, cross-checked against the SQL results.
 
 ![Overview](images/Page1_Overview.png)
-*Caption: KPI cards, net sales by year, and gross to net sales for 2025*
+   *Caption: KPI cards, net sales by year, and gross to net sales for 2025*
 
 ![Trends](images/Page2_Trends.png)
-*Caption: Monthly net sales and seasonality, 2022 to 2025*
+   *Caption: Monthly net sales and seasonality, 2022 to 2025*
 
 ![Products](images/Page3_Products.png)
-*Caption: Category and product sales, profit and margin*
+   *Caption: Category and product sales, profit and margin*
 
 ![Regions](images/Page4_Regions.png)
-*Caption: Net sales by region, store, channel and payment method, plus top customers*
+   *Caption: Net sales by region, store, channel and payment method, plus top customers*
 
 ![Profit Leaks](images/Page5_Profit_Leaks.png)
-*Caption: Profit lost to discounts and returns*
+   *Caption: Profit lost to discounts and returns*
 
 ---
 
@@ -407,7 +407,7 @@ ORDER BY total_loss_profit DESC, Product_Name;
 ├── README.md
 ├── sql/      # 01_data_cleaning.sql, 02_data_analysis.sql
 ├── images/   # Page1_Overview.png to Page5_Profit_Leaks.png
-├── docs/     # Final_Project_Documentation.pdf, Superstore_PowerBI_Project.pdf
+├── docs/     # Final Project Documentation.pdf, Superstore_PowerBI_Project.pdf
 └── data/     # optional: only if the dataset's license allows sharing
 ```
 
